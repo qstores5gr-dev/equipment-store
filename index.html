@@ -130,8 +130,6 @@
     .q5-table tbody input { width:100%; min-width:0; border:0; outline:0; background:transparent; color:#111; text-align:center; font:8pt 'Noto Sans Sinhala',Arial,sans-serif; padding:0; }
     .q5-table tbody td:first-child input { text-align:left; }
     .q5-footer { margin-top:auto; padding-top:7mm; color:#111; }
-    .q5-signatures { display:grid; grid-template-columns:1fr 1fr; gap:16mm; font-size:9pt; }
-    .q5-signature-space { height:17mm; border-bottom:1px dotted #222; width:78%; margin-top:8mm; }
     .q5-page-number { text-align:center; font:9pt Arial,sans-serif; margin-top:4mm; }
     .q5-date-line { border-bottom:1px dotted #222; padding:0 2mm 1mm; min-width:35mm; text-align:center; }
     @media print {
@@ -322,7 +320,7 @@
           <button type="button" onclick="printQ5()" class="rounded-xl bg-emerald-700 hover:bg-emerald-600 px-5 py-3 font-bold"><i class="fa-solid fa-print mr-2"></i>Print / Save as PDF</button>
           <span id="q5-result-count" class="text-sm text-slate-300">ලෙජරය සහ ස්ථානය තෝරන්න.</span>
         </div>
-        <p class="text-xs text-slate-400 mt-3">සටහන: පිටුවකට පේළි 20 බැගින් බෙදේ. සෑම පිටුවකම භාරදීම් / භාරගැනීම් අත්සන් සහ Page අංකය පෙන්වයි. මුද්‍රණයට පෙර වගුවේ නාම හා ප්‍රමාණ කොටු සංස්කරණය කළ හැක.</p>
+        <p class="text-xs text-slate-400 mt-3">සටහන: පිටුවකට පේළි 20 බැගින් බෙදේ. සෑම පිටුවකම Page අංකය පෙන්වයි. මුද්‍රණයට පෙර වගුවේ නාම හා ප්‍රමාණ කොටු සංස්කරණය කළ හැක.</p>
       </div>
       <div id="q5-empty" class="glass rounded-2xl p-8 text-center text-slate-400 no-print">Q5 වගුව පෙන්වීමට ලෙජරය සහ ස්ථානය තෝරන්න.</div>
       <div id="q5-pages"></div>
@@ -797,8 +795,7 @@
             '<th><span class="q5-vertical-label">නිකුත් කිරීමේ එකතුව<br>Total Issues</span></th>' +
             '<th><span class="q5-vertical-label">Remaining on Change<br>Authorised Establishment</span></th>' +
           '</tr></thead><tbody>' + rows + '</tbody></table>' +
-        '<div class="q5-footer"><div class="q5-signatures">' +
-          </div><div class="q5-page-number">Page ' + pageNo + ' of ' + pageTotal + '</div></div></section>';
+        '<div class="q5-footer"><div class="q5-page-number">Page ' + pageNo + ' of ' + pageTotal + '</div></div></section>';
     }
 
     function renderQ5Preview() {
